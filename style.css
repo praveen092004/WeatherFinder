@@ -1,0 +1,63 @@
+body {
+    background: linear-gradient(to left,#1591DC, #a380cbd5);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    color: white;
+}
+
+header {
+    margin: 10px;
+    padding: 10px;
+}
+
+main {
+    text-align: center;
+}
+
+#search {
+    width: 200px;
+    padding: 10px;
+    border: 2px solid white;
+    color: white;
+    background-color: transparent;
+    border-radius: 20px;
+    transition: all 0.5s ease;
+}
+
+::-webkit-input-placeholder {
+    color: white;
+}
+
+#search:focus {
+    outline: none;
+    background: transparent;
+    width: 400px;
+}
+
+#search:hover {
+    width: 400px;
+}
+
+.display-info {
+    background-color: #e5e3e34b;
+    padding: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2rem;
+    width: 300px;
+    border-radius: 20px;
+    animation: slideIn 0.5s ease-in;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0px);
+        opacity: 1;
+    }
+}
